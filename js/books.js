@@ -15,7 +15,7 @@ const books = [
             "A heartwarming story about friendship, memories and self-discovery. A journey that stays with readers long after the final page.",
 
         whatsappMessage:
-            "Hello Threshold Publication,%0A%0AI would like to purchase:%0AThe Last Summer"
+            "Hello ThinkShelf,%0A%0AI would like to purchase:%0AThe Last Summer"
     },
 
     {
@@ -34,7 +34,7 @@ const books = [
             "A practical guide to building positive habits, improving focus and creating a calmer, more productive life.",
 
         whatsappMessage:
-            "Hello Threshold Publication,%0A%0AI would like to purchase:%0AOne Day At A Time"
+            "Hello ThinkShelf,%0A%0AI would like to purchase:%0AOne Day At A Time"
     },
 
     {
@@ -53,7 +53,7 @@ const books = [
             "Learn mindset techniques, goal setting strategies and practical methods for creating meaningful personal growth.",
 
         whatsappMessage:
-            "Hello Threshold Publication,%0A%0AI would like to purchase:%0AManifesting"
+            "Hello ThinkShelf,%0A%0AI would like to purchase:%0AManifesting"
     },
     
     {
@@ -76,6 +76,6 @@ const books = [
         "A practical guide to healthy and glowing skin.",
 
     whatsappMessage:
-        "Hello Threshold Publication,%0A%0AI would like to purchase:%0AHealthy Skin Guide"
+        "Hello ThinkShelf,%0A%0AI would like to purchase:%0AHealthy Skin Guide"
     }
 ];
